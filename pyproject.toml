@@ -1,0 +1,14 @@
+[project]
+name = "patient-data-agent"
+version = "0.1.0"
+requires-python = ">=3.12"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["patient_data_agent"]
+
+[tool.setuptools.package-data]
+patient_data_agent = ["prompts/*.md"]

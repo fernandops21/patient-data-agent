@@ -1,0 +1,107 @@
+{
+  "noise": {
+    "class_shares": {
+      "A": 0.381,
+      "B": 0.3256,
+      "D": 0.2157,
+      "C": 0.0777
+    },
+    "distribution_checks": {
+      "age_uniform_chi2_p": 0.8608709341207147,
+      "protein_ratio_uniform_ks_p": 0.33425953256164376,
+      "medication_count_poisson_gof_p": 0.9872007945983303,
+      "medication_count_var_over_mean": 0.9839913574869725,
+      "days_hospitalized_poisson_gof_p": 0.6731840752573739,
+      "days_hospitalized_var_over_mean": 1.0165085534607805,
+      "lab_on_bmi": {
+        "slope": 1.0001743716933682,
+        "intercept": -0.006559252899255019,
+        "r2": 0.9995835115182164,
+        "residual_sd": 0.10036842860753634
+      }
+    },
+    "smallest_holm_p": 0.5388964533629557,
+    "significant_after_holm": [],
+    "max_effect_size": 0.02759414608336886,
+    "min_power_small_effect": 0.9999873961530084,
+    "models": {
+      "cv_scores": {
+        "baseline (class shares)": {
+          "balanced_accuracy": 0.25,
+          "f1_macro": 0.13794351918899347,
+          "log_loss": 1.26237039973325
+        },
+        "logistic regression": {
+          "balanced_accuracy": 0.24808167656066543,
+          "f1_macro": 0.17374782855762944,
+          "log_loss": 1.2670913762814262
+        },
+        "gradient boosting": {
+          "balanced_accuracy": 0.24681995613003646,
+          "f1_macro": 0.2242224136304884,
+          "log_loss": 1.3363038256618043
+        }
+      },
+      "permutation": {
+        "log_loss": 1.2670913762814262,
+        "shuffled_log_loss_mean": 1.2667888174482347,
+        "p": 0.6336633663366337
+      }
+    }
+  },
+  "signal": {
+    "class_shares": {
+      "A": 0.4145,
+      "B": 0.3032,
+      "D": 0.2029,
+      "C": 0.0794
+    },
+    "distribution_checks": {
+      "age_uniform_chi2_p": 0.8608709341207147,
+      "protein_ratio_uniform_ks_p": 0.33425953256164376,
+      "medication_count_poisson_gof_p": 0.9872007945983303,
+      "medication_count_var_over_mean": 0.9839913574869725,
+      "days_hospitalized_poisson_gof_p": 0.6731840752573739,
+      "days_hospitalized_var_over_mean": 1.0165085534607805,
+      "lab_on_bmi": {
+        "slope": 0.5574110290201,
+        "intercept": 12.949819270120042,
+        "r2": 0.5679425256366238,
+        "residual_sd": 3.232082930982902
+      }
+    },
+    "smallest_holm_p": 4.788935490012396e-69,
+    "significant_after_holm": [
+      "age",
+      "smoker",
+      "bmi",
+      "exercise_frequency"
+    ],
+    "max_effect_size": 0.1385072183735303,
+    "min_power_small_effect": 0.9999873961530084,
+    "models": {
+      "cv_scores": {
+        "baseline (class shares)": {
+          "balanced_accuracy": 0.25,
+          "f1_macro": 0.14651820431247792,
+          "log_loss": 1.2516452428891174
+        },
+        "logistic regression": {
+          "balanced_accuracy": 0.2884383958635174,
+          "f1_macro": 0.2509775778089293,
+          "log_loss": 1.211043285574617
+        },
+        "gradient boosting": {
+          "balanced_accuracy": 0.28761343140003404,
+          "f1_macro": 0.2778838909214532,
+          "log_loss": 1.2880770496093508
+        }
+      },
+      "permutation": {
+        "log_loss": 1.211043285574617,
+        "shuffled_log_loss_mean": 1.2562070507356835,
+        "p": 0.009900990099009901
+      }
+    }
+  }
+}

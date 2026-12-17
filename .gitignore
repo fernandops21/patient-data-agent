@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.env
+artifacts/
+*.egg-info/
+logs/
+data/documents.zip
+SUMMARY_FOR_APPROVAL.md
+VERIFICATION_REPORT.md

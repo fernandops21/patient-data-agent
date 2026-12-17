@@ -1,0 +1,28 @@
+# data & stats
+pandas
+numpy
+scipy
+statsmodels
+scikit-learn
+joblib
+duckdb
+awswrangler
+boto3
+# plots
+matplotlib
+seaborn
+# LLM / agent / retrieval
+langchain
+langchain-anthropic
+langchain-aws
+langchain-chroma
+fastembed
+# app & utils
+streamlit
+python-dotenv
+pyyaml
+# notebooks & tests
+ipykernel
+nbformat
+nbconvert
+pytest
